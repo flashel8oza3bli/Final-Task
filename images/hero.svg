@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="شبكة مترابطة">
+<rect width="400" height="300" rx="24" fill="#12304a"/>
+<g stroke="#5fb4d9" stroke-width="2" fill="none">
+<line x1="200" y1="150" x2="80" y2="70"/>
+<line x1="200" y1="150" x2="320" y2="70"/>
+<line x1="200" y1="150" x2="70" y2="230"/>
+<line x1="200" y1="150" x2="330" y2="225"/>
+<line x1="80" y1="70" x2="320" y2="70" stroke-dasharray="6 6"/>
+<line x1="70" y1="230" x2="330" y2="225" stroke-dasharray="6 6"/>
+</g>
+<circle cx="200" cy="150" r="38" fill="#f2a33a"/>
+<text x="200" y="158" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#12304a">AI</text>
+<g fill="#5fb4d9">
+<circle cx="80" cy="70" r="20"/>
+<circle cx="320" cy="70" r="20"/>
+<circle cx="70" cy="230" r="20"/>
+<circle cx="330" cy="225" r="20"/>
+</g>
+<g font-family="sans-serif" font-size="12" font-weight="700" fill="#12304a" text-anchor="middle">
+<text x="80" y="74">5G</text>
+<text x="320" y="74">IoT</text>
+<text x="70" y="234">VR</text>
+<text x="330" y="229">BC</text>
+</g>
+</svg>

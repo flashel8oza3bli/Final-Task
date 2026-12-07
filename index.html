@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مستقبل تطبيقات الإنترنت</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+<header class="hero">
+<div class="hero-text">
+<h1 id="main-title">مستقبل تطبيقات الإنترنت</h1>
+<p class="lead">كيف تتحول الشبكة من أداة لتبادل المعلومات إلى بنية تحتية للابتكار والنمو الاقتصادي في القرن الحادي والعشرين.</p>
+<div class="actions">
+<button id="welcomeBtn" class="btn primary" onclick="showWelcome()">اضغط للترحيب</button>
+<button id="themeBtn" class="btn" onclick="changeTheme()">غيّر لون الخلفية</button>
+<button id="toggleBtn" class="btn" onclick="toggleSection()">إخفاء الجدول</button>
+</div>
+<div id="welcomeBox" class="welcome-box">اضغط على زر الترحيب لقراءة رسالة الصفحة.</div>
+</div>
+<img class="hero-img" src="images/hero.svg" alt="شبكة مترابطة تجمع الذكاء الاصطناعي وإنترنت الأشياء">
+</header>
+
+<main class="container">
+<section class="intro">
+<h2>مقدمة</h2>
+<p>يشهد العالم تحولاً رقمياً غير مسبوق، وأصبح الإنترنت البنية التحتية الأساسية للابتكار. وتشير تقارير الاتحاد الدولي للاتصالات (ITU) إلى أن عدد مستخدمي الإنترنت سيصل إلى 7.5 مليار مستخدم بحلول عام 2030، مما يخلق بيئة خصبة للابتكار والتطوير.</p>
+</section>
+
+<section>
+<h2>أبرز الاتجاهات المستقبلية</h2>
+<div class="cards">
+<article class="card">
+<h3>الجيل الخامس والسادس</h3>
+<p>توفر شبكات 5G/6G سرعات تصل إلى 20 جيجابت/ثانية وزمن استجابة أقل من 1 مللي ثانية، وتدعم تطبيقات حساسة للزمن مثل السيارات ذاتية القيادة والجراحة عن بُعد.</p>
+</article>
+<article class="card">
+<h3>إنترنت الأشياء IoT</h3>
+<p>من المتوقع أن يصل عدد الأجهزة المتصلة إلى 75 مليار جهاز، وتشمل تطبيقاته المدن الذكية والزراعة الدقيقة والرعاية الصحية عن بُعد.</p>
+</article>
+<article class="card">
+<h3>الذكاء الاصطناعي</h3>
+<p>ينمو سوق الذكاء الاصطناعي بمعدل سنوي مركب يبلغ 37.3% خلال الفترة 2023-2030، وتعتمد عليه المساعدات الذكية وأنظمة التوصية مثل Netflix وAmazon.</p>
+</article>
+</div>
+</section>
+
+<section>
+<h2>الواقع المعزز والافتراضي</h2>
+<div class="split">
+<div class="panel">
+<h3>الواقع المعزز AR</h3>
+<p>يضيف عناصر رقمية فوق العالم الحقيقي عبر الهاتف أو النظارات الذكية، مثل لعبة Pokémon Go.</p>
+</div>
+<div class="panel">
+<h3>الواقع الافتراضي VR</h3>
+<p>ينقلك إلى عالم ثلاثي الأبعاد بالكامل باستخدام نظارة خاصة، كزيارة موقع سياحي وكأنك موجود فيه.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>البلوك تشين</h2>
+<p>هو دفتر حسابات رقمي مفتوح للجميع، يُكتب فيه بقلم حبر لا يُمسح، ومع كل شخص في الشبكة نسخة مطابقة منه، فلا نحتاج إلى وسيط يراقبنا.</p>
+</section>
+
+<section id="tableSection">
+<h2>مقارنة سريعة</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>التقنية</th>
+<th>الفكرة</th>
+<th>مثال تطبيقي</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5G/6G</td>
+<td>سرعة عالية وزمن استجابة منخفض</td>
+<td>الجراحة عن بُعد</td>
+</tr>
+<tr>
+<td>IoT</td>
+<td>ربط الأجهزة بالإنترنت</td>
+<td>العدادات الذكية</td>
+</tr>
+<tr>
+<td>AI</td>
+<td>تحليل البيانات والتنبؤ بالسلوك</td>
+<td>أنظمة التوصية</td>
+</tr>
+<tr>
+<td>AR/VR</td>
+<td>دمج أو استبدال الواقع بعالم رقمي</td>
+<td>التدريب والتعليم</td>
+</tr>
+<tr>
+<td>البلوك تشين</td>
+<td>سجل لامركزي لا يمكن تعديله</td>
+<td>العقود الذكية</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<p>تكليف نهائي: تنسيق صفحة الويب وإضافة التفاعل باستخدام CSS وJavaScript</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
